@@ -20,3 +20,6 @@ I never liked orange lights; I prefer white.
 
 [h2]Compatibility[/h2]
 Safe to add to an existing save. Lights still on the vanilla orange turn white straight away; lights you've recolored keep their color until you use Apply to all existing lights.
+
+[h2]Discord[/h2]
+Questions, bug reports and suggestions are welcome on [url=https://discord.gg/3Sfwq5C7np]Discord[/url].
